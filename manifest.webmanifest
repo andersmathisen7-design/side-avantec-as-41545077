@@ -1,0 +1,25 @@
+{
+  "name": "Avantec AS",
+  "short_name": "Avantec AS",
+  "description": "Avantec er en rørleggerbedrift i Fetsund. Se hva vi gjør, og send oss en e-post om jobben du trenger hjelp til.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3d63",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
